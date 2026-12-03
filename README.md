@@ -228,3 +228,7 @@ The model is fine-tuned **separately for each of the 8 ICASA categories**, using
 ## Key Goal
 
 > Automate the extraction of structured, ICASA-compliant crop experiment data from scientific literature using fine-tuned LLMs, reducing manual curation effort while maintaining data quality for use in crop modeling and agricultural research.
+
+Acknowledgements
+This work was created as part of the NFDI consortium FAIRagro (www.fairagro.net). We gratefully acknowledge the financial support of the German Research Foundation (DFG) – project number 501899475.
+<img src="https://fairagro.net/assets/Fairagro_Logo_lb_ohLiRand_weiss.svg" alt="FAIRagro Logo" style="width:300px;"/>
